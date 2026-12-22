@@ -1,0 +1,18 @@
+{
+  "name": "keyboard-macro-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Record reusable keyboard macros, compose them in JavaScript, and optionally shut down Windows.",
+  "scripts": {
+    "start": "node src/main.js",
+    "record": "node src/keyboard/recorder.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@fainthit/uiohook-napi-suppress": "^1.6.4",
+    "@nut-tree-fork/nut-js": "^4.2.6"
+  }
+}

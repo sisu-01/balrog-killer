@@ -1,0 +1,2912 @@
+{
+  "version": 1,
+  "name": "test",
+  "recordedAt": "2026-12-19T10:15:22.463Z",
+  "durationMs": 17709.039,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 1402.926,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 1495.831,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 14,
+      "at": 1882.804,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 14,
+      "at": 1953.863,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 112,
+      "at": 2327.93,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 112,
+      "at": 2400.85,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 2510.934,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 2567.884,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 2585.87,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 2640.873,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 2661.808,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 2722.923,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 2801.831,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 22,
+      "at": 2915.836,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 2930.881,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 22,
+      "at": 2983.942,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 3027.966,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 3147.895,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 3223.918,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 3302.887,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 3314.957,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 3362.807,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 3375.785,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 25,
+      "at": 3448.91,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 3457.745,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 25,
+      "at": 3545.905,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 3546.891,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 21,
+      "at": 3630.908,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 3668.875,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 21,
+      "at": 3717.836,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 3729.82,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 3796.918,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 44,
+      "at": 3928.801,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 44,
+      "at": 3999.86,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 44,
+      "at": 4085.285,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 44,
+      "at": 4154.991,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 44,
+      "at": 4227.815,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 44,
+      "at": 4300.811,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 28,
+      "at": 4579.804,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 28,
+      "at": 4651.849,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 30,
+      "at": 6920.255,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 6967.101,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 30,
+      "at": 6986.953,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 7024.142,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 7062.16,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 7103.907,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 7127.818,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 7186.02,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 7209.898,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 7264.922,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 7687.869,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 7780.871,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 7782.089,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 7846.847,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 7869.865,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 7903.879,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 7944.759,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 54,
+      "at": 8014.914,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 8016.006,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 8106.841,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 54,
+      "at": 8125.759,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 8160.966,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 8219.924,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 46,
+      "at": 8292.823,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 8307.763,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 8345.926,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 46,
+      "at": 8385.775,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 8423.924,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 8476.866,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 8477.736,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 8510.76,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 47,
+      "at": 8533.818,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 8566.936,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 8618.871,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 47,
+      "at": 8619.997,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 8687.948,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 8689.017,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 8756.919,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 36,
+      "at": 8758.006,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 36,
+      "at": 8819.885,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 54,
+      "at": 8889.808,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 8951.814,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 9008.811,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 54,
+      "at": 9033.878,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": true,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 9068.807,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 50,
+      "at": 9147.812,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 9156.859,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 16,
+      "at": 9201.809,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 9273.872,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 50,
+      "at": 9274.919,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 16,
+      "at": 9308.813,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 9328.778,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 9357.919,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 9416.81,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 18,
+      "at": 9442.723,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 9489.802,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 18,
+      "at": 9501.703,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 52,
+      "at": 9530.833,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 9565.803,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 52,
+      "at": 9594.786,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 28,
+      "at": 9667.809,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 28,
+      "at": 9735.79,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 18,
+      "at": 9899.799,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 18,
+      "at": 9949.803,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 9966.797,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 10038.779,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 10048.722,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 10136.778,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 10149.783,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 24,
+      "at": 10219.153,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 10253.989,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 24,
+      "at": 10288.076,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 30,
+      "at": 10311.03,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 10357.999,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 30,
+      "at": 10427.971,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 10446.051,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 10447.652,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 10519.058,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 10566.046,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 10573.719,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 10623.808,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 10661.884,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 10681.88,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 10705.892,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 10707.22,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 16,
+      "at": 10748.893,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 10793.094,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 24,
+      "at": 10815.946,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 16,
+      "at": 10865.945,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 10915.888,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 24,
+      "at": 10944.863,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 18,
+      "at": 10976.898,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 11017.858,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 11043.925,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 18,
+      "at": 11081.813,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 11119.882,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 11149.843,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 11207.913,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 11229.791,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 11266.926,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 11289.96,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 11346.908,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 11384.912,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 11396.746,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 11460.947,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 11494.788,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 11513.872,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 30,
+      "at": 11526.724,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 11563.964,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 11574.759,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 30,
+      "at": 11609.829,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 11659.91,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 11674.821,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 50,
+      "at": 11794.818,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 11811.712,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 11812.702,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 50,
+      "at": 11901.835,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 11930.802,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 14,
+      "at": 12316.815,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 14,
+      "at": 12363.837,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 14,
+      "at": 12443.035,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 14,
+      "at": 12513.274,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 14,
+      "at": 12587.23,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 14,
+      "at": 12698.012,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 12935.011,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 50,
+      "at": 12999.945,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 13025.998,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 50,
+      "at": 13069.983,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 13105.006,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 13174.026,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 13204.945,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 13242.961,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 13258.962,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 13359.973,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 18,
+      "at": 13381.988,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 18,
+      "at": 13448.952,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 13450.311,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 13566.011,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 13582.946,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 13620.927,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 13644.967,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 13703.001,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 18,
+      "at": 13800.007,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 18,
+      "at": 13879.043,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 13880.422,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 13950.972,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 13970.989,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 14030.026,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 14082.981,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 19,
+      "at": 14118.001,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 14149.989,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 14196.993,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 19,
+      "at": 14203.171,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 14234.943,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 14299.016,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 14300.887,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 14320.94,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 14358.943,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 14369.009,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 14435.957,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 50,
+      "at": 14437.346,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 50,
+      "at": 14499.896,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 14518.874,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 14584.932,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 14586.071,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 30,
+      "at": 14648.865,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 14657.749,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 14701.884,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 30,
+      "at": 14762.878,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 14771.805,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 14815.873,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 14850.883,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 14859.897,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 16,
+      "at": 14897.861,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 14943.82,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 16,
+      "at": 14961.796,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 35,
+      "at": 14962.965,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 35,
+      "at": 15025.859,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 15054.898,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 15118.863,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 15147.848,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 34,
+      "at": 15194.845,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 15196.046,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 34,
+      "at": 15260.937,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 15281.838,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 15330.863,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 15345.833,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 15398.787,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 15436.779,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 15453.799,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 15474.708,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 32,
+      "at": 15538.807,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 15551.711,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 49,
+      "at": 15592.83,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 32,
+      "at": 15633.805,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 49,
+      "at": 15649.799,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 15681.801,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 38,
+      "at": 15722.78,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 15788.801,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 38,
+      "at": 15803.794,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 15820.845,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 15889.782,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 15890.951,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 15931.811,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 15988.804,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 33,
+      "at": 15997.787,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 16026.858,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 16060.105,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 33,
+      "at": 16126.999,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 57,
+      "at": 16128.811,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 16135.223,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 30,
+      "at": 16175.869,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 57,
+      "at": 16213.871,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 37,
+      "at": 16222.833,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 30,
+      "at": 16263.939,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 31,
+      "at": 16330.929,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 37,
+      "at": 16356.956,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 20,
+      "at": 16382.85,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 25,
+      "at": 16438.863,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 31,
+      "at": 16440.351,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 20,
+      "at": 16472.949,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 25,
+      "at": 16501.919,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 52,
+      "at": 16592.922,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 52,
+      "at": 16633.936,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}
