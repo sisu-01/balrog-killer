@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "enter",
+  "recordedAt": "2026-12-22T14:57:06.002Z",
+  "durationMs": 146.002,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 28,
+      "at": 65.918,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 28,
+      "at": 130.928,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}

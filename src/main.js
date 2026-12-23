@@ -1,17 +1,12 @@
-import {
-    delay,
-    playMacro,
-    typeText,
-    tap,
-    press,
-    release,
-    setTypingDelay,
-    startEmergencyStop
-} from "./keyboard/player.js";
+import { delay, playMacro, setTypingDelay, startEmergencyStop } from "./keyboard/player.js";
 
-import { Key } from "./keyboard/keyMapper.js";
 import { uIOhook } from "@fainthit/uiohook-napi-suppress";
-import { scheduleShutdown, cancelShutdown } from "./system/shutdown.js";
+import { cancelShutdown } from "./system/shutdown.js";
+import { launchNexonGame } from "./utils/start.js";
+
+import "dotenv/config";
+import { doubleClickTemplate } from "./templateMatcher/templateMatcher.js";
+import { isMapleStoryRunning } from "./healthCheck/healthCheck.js";
 
 // ============================================================
 // 사용자 설정
@@ -36,42 +31,146 @@ await setTypingDelay(30);
 // 위에서 아래 순서대로 실행됩니다.
 // 녹화 매크로와 직접 작성한 키 입력/딜레이를 자유롭게 섞을 수 있습니다.
 // ============================================================
-
+const initScenario = [
+  {
+    name: "게임 실행",
+    run: async ({ signal }) => {
+      launchNexonGame();
+      await delay(59341, { signal });
+    }
+  },
+  {
+    name: "서버 선택",
+    run: async ({ signal }) => {
+      await doubleClickTemplate( "./src/templates/크로아1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/크로아2.png", { threshold: 0.9 } );
+      playMacro("choose-server", { signal })
+      await delay(5345, { signal });
+    }
+  },
+  {
+    name: "캐릭터 선택",
+    run: async ({ signal }) => {
+      playMacro("enter", { signal });
+      await delay(10489, { signal });
+    }
+  },
+]
 const scenario = [
-    {
-        name: "메모장 테스트1",
-        run: ({ signal }) => playMacro("test", { signal })
-    },
-    {
-        name: "화면 로딩 대기",
-        run: ({ signal }) => delay(3000, { signal })
-    },
-    {
-        name: "메모장 테스트2",
-        run: ({ signal }) => playMacro("test", { signal })
-    },
-
-    // 직접 키 입력을 추가하고 싶다면 아래처럼 항목을 추가하세요.
-    // ,{
-    //     name: "주소창 열고 URL 입력",
-    //     run: async ({ signal }) => {
-    //         if (signal.aborted) throw new Error("중단됨");
-    //         await tap(Key.LeftControl, Key.L); // Ctrl + L
-    //         await typeText("https://example.com", { signal });
-    //         await tap(Key.Enter);
-    //     }
-    // }
-    // ,{
-    //     name: "Shift를 누른 채 다른 키 입력",
-    //     run: async () => {
-    //         await press(Key.LeftShift);
-    //         try {
-    //             await tap(Key.A);
-    //         } finally {
-    //             await release(Key.LeftShift);
-    //         }
-    //     }
-    // }
+  {
+      name: "발록 선택",
+      run: async ({ signal }) => {
+      await doubleClickTemplate( "./src/templates/보스아이콘.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/보스이동.png", { threshold: 0.9 } );
+      await delay(4567, { signal });
+      }
+  },
+  {
+    name: "채널 변경",
+    run: async ({ signal }) => {
+      await doubleClickTemplate( "./src/templates/채널이동아이콘.png", { threshold: 0.9 } );
+      await playMacro("moveChannel", { signal });
+      await delay(4123, { signal });
+    }
+  },
+  {
+    name: "무영 말걸기",
+    run: async ({ signal }) => {
+      await doubleClickTemplate( "./src/templates/스킬북.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/1차1.png", { threshold:0.95 } );
+      await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+      // await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+      await delay(1519, { signal });
+      await doubleClickTemplate( "./src/templates/무영.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/입장하기.png", { threshold: 0.9 } );
+      await delay(3472, { signal });
+    }
+  },
+  {
+    name: "자리잡기",
+    run: async ({ signal }) => {
+      await playMacro("watchLeft", { signal });
+      await doubleClickTemplate( "./src/templates/0차1.png", { threshold:0.95 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+      await playMacro("watchRight", { signal });
+      await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
+      await delay(2590, { signal });
+      await playMacro("watchLeft", { signal });
+      await delay(2126, { signal });
+      await playMacro("watchLeft", { signal });
+    }
+  },
+  {
+    name: "3분 대기",
+    run: async ({ signal }) => {
+      await delay(170000, { signal });  
+    }
+  },
+  {
+    name: "발록 죽이기",
+    run: async ({ signal }) => {
+      await playMacro("watchRight", { signal });
+      await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
+      await delay(11000, { signal });
+    }
+  },
+  {
+    name: "나가기",
+    run: async ({ signal }) => {
+      await playMacro("watchLeft", { signal });
+      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+      await delay(1000, { signal });
+      await playMacro("watchRight", { signal });
+      await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await delay(1000, { signal });
+      await playMacro("watchLeft", { signal });
+      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+      await delay(1000, { signal });
+      await playMacro("movePortal", { signal });
+      await delay(5634, { signal });
+    }
+  },
+// 직접 키 입력을 추가하고 싶다면 아래처럼 항목을 추가하세요.
+// ,{
+//     name: "주소창 열고 URL 입력",
+//     run: async ({ signal }) => {
+//         if (signal.aborted) throw new Error("중단됨");
+//         await tap(Key.LeftControl, Key.L); // Ctrl + L
+//         await typeText("https://example.com", { signal });
+//         await tap(Key.Enter);
+//     }
+// }
+// ,{
+//     name: "Shift를 누른 채 다른 키 입력",
+//     run: async () => {
+//         await press(Key.LeftShift);
+//         try {
+//             await tap(Key.A);
+//         } finally {
+//             await release(Key.LeftShift);
+//         }
+//     }
+// }
 ];
 
 // ============================================================
@@ -85,62 +184,105 @@ let shutdownWasScheduled = false;
 startEmergencyStop(controller);
 
 try {
-    console.log("자동화 시작. 중단하려면 F12를 누르세요.\n");
+  console.log("자동화 시작. 중단하려면 F12를 누르세요.\n");
 
+  if (false) {
+    console.log("초기 시나리오 시작");
+    for (const [index, step] of initScenario.entries()) {
+      if (signal.aborted) {
+        throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
+      }
+  
+      console.log(`[${index + 1}/${initScenario.length}] ${step.name}`);
+      await step.run({ signal });
+  
+      // 마지막 단계 도중 F12가 눌린 경우에도 종료 예약으로 넘어가지 않는다.
+      if (signal.aborted) {
+        throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
+      }
+    }
+    console.log("초기 시나리오 실행 완료.");
+  }
+
+  let loopCount = 0;
+
+  while (!signal.aborted) {
+    loopCount++;
+    console.log(`\n========== ${loopCount}회차 시작 ==========\n`);
     for (const [index, step] of scenario.entries()) {
-        if (signal.aborted) {
-            throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
-        }
-
-        console.log(`[${index + 1}/${scenario.length}] ${step.name}`);
-        await step.run({ signal });
-
-        // 마지막 단계 도중 F12가 눌린 경우에도 종료 예약으로 넘어가지 않는다.
-        if (signal.aborted) {
-            throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
-        }
-    }
-
-    console.log("\n모든 시나리오 실행 완료.");
-
-    if (ENABLE_SHUTDOWN) {
-        await scheduleShutdown({
-            delaySeconds: SHUTDOWN_DELAY_SECONDS,
-            force: FORCE_CLOSE_APPS
+      if (signal.aborted) {
+        throw Object.assign(new Error("사용자에 의해 중단됨"), {
+          name: "AbortError"
         });
-        shutdownWasScheduled = true;
+      }
+      // 실행 도중 게임이 종료되었는지도 확인
+      if (!(await isMapleStoryRunning())) {
+        console.log("MapleStory.exe가 종료되었습니다.");
+        throw Object.assign(new Error("게임 종료 감지"), {
+          name: "GameExitError"
+        });
+      }
+      console.log(`[${index + 1}/${scenario.length}] ${step.name}`);
+      await step.run({ signal });
+    }
+    console.log(`\n========== ${loopCount}회차 완료 ==========\n`);
+  }
 
-        console.log(`종료까지 ${SHUTDOWN_DELAY_SECONDS}초 남았습니다. 취소하려면 F12를 누르세요.`);
-        await delay((SHUTDOWN_DELAY_SECONDS + 1) * 1000, { signal });
-    } else {
-        console.log("종료 기능은 비활성화되어 있습니다. ENABLE_SHUTDOWN을 true로 바꾸면 종료됩니다.");
-    }
+
+  // for (const [index, step] of scenario.entries()) {
+  //   if (signal.aborted) {
+  //     throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
+  //   }
+
+  //   console.log(`[${index + 1}/${scenario.length}] ${step.name}`);
+  //   await step.run({ signal });
+
+  //   // 마지막 단계 도중 F12가 눌린 경우에도 종료 예약으로 넘어가지 않는다.
+  //   if (signal.aborted) {
+  //     throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
+  //   }
+  // }
+
+  // console.log("\n모든 시나리오 실행 완료.");
+
+  // if (ENABLE_SHUTDOWN) {
+  //   await scheduleShutdown({
+  //     delaySeconds: SHUTDOWN_DELAY_SECONDS,
+  //     force: FORCE_CLOSE_APPS
+  //   });
+  //   shutdownWasScheduled = true;
+
+  //   console.log(`종료까지 ${SHUTDOWN_DELAY_SECONDS}초 남았습니다. 취소하려면 F12를 누르세요.`);
+  //   await delay((SHUTDOWN_DELAY_SECONDS + 1) * 1000, { signal });
+  // } else {
+  //   console.log("종료 기능은 비활성화되어 있습니다. ENABLE_SHUTDOWN을 true로 바꾸면 종료됩니다.");
+  // }
 } catch (error) {
-    if (error.name === "AbortError" || signal.aborted) {
-        console.warn("\n자동화가 중단되었습니다.");
-        if (shutdownWasScheduled) {
-            try {
-                await cancelShutdown();
-            } catch (cancelError) {
-                console.error("Windows 종료 예약 취소 실패:", cancelError.message);
-                console.error("필요하면 명령 프롬프트에서 shutdown /a 를 실행하세요.");
-            }
-        }
-    } else {
-        console.error("자동화 오류:", error);
-        if (shutdownWasScheduled) {
-            try {
-                await cancelShutdown();
-            } catch (cancelError) {
-                console.error("종료 예약 취소 실패:", cancelError.message);
-            }
-        }
-        process.exitCode = 1;
+  if (error.name === "AbortError" || signal.aborted) {
+    console.warn("\n자동화가 중단되었습니다.");
+    if (shutdownWasScheduled) {
+      try {
+        await cancelShutdown();
+      } catch (cancelError) {
+        console.error("Windows 종료 예약 취소 실패:", cancelError.message);
+        console.error("필요하면 명령 프롬프트에서 shutdown /a 를 실행하세요.");
+      }
     }
+  } else {
+    console.error("자동화 오류:", error);
+    if (shutdownWasScheduled) {
+      try {
+        await cancelShutdown();
+      } catch (cancelError) {
+        console.error("종료 예약 취소 실패:", cancelError.message);
+      }
+    }
+    process.exitCode = 1;
+  }
 } finally {
-    try {
-        uIOhook.stop();
-    } catch {
-        // 이미 종료된 경우 무시
-    }
+  try {
+    uIOhook.stop();
+  } catch {
+    // 이미 종료된 경우 무시
+  }
 }

@@ -13,6 +13,10 @@
   },
   "dependencies": {
     "@fainthit/uiohook-napi-suppress": "^1.6.4",
-    "@nut-tree-fork/nut-js": "^4.2.6"
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "@techstark/opencv-js": "^5.0.0-release.1",
+    "dotenv": "^18.0.10",
+    "screenshot-desktop": "^1.15.8",
+    "sharp": "^0.35.6"
   }
 }

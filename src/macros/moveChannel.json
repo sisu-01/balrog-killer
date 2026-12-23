@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "moveChannel",
+  "recordedAt": "2026-12-23T04:13:08.420Z",
+  "durationMs": 506.051,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 61005,
+      "at": 153.997,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 28,
+      "at": 213.948,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61005,
+      "at": 238.836,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 28,
+      "at": 270.871,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}

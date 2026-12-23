@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "watchRight",
+  "recordedAt": "2026-12-23T04:33:17.824Z",
+  "durationMs": 857.242,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 61005,
+      "at": 483.312,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61005,
+      "at": 540.091,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}

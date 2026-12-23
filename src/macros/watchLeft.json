@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "watchLeft",
+  "recordedAt": "2026-12-23T04:29:48.463Z",
+  "durationMs": 533.226,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 61003,
+      "at": 257.774,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61003,
+      "at": 314.16,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "choose-server",
+  "recordedAt": "2026-12-22T14:53:10.707Z",
+  "durationMs": 413.03,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 61000,
+      "at": 195.883,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 28,
+      "at": 254.829,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61000,
+      "at": 286.786,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 28,
+      "at": 312.818,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}

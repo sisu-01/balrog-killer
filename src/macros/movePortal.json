@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "movePortal",
+  "recordedAt": "2026-12-23T09:21:51.165Z",
+  "durationMs": 1045.072,
+  "events": [
+    {
+      "type": "down",
+      "keycode": 61003,
+      "at": 299.063,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "down",
+      "keycode": 61000,
+      "at": 398.902,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61003,
+      "at": 455.976,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    },
+    {
+      "type": "up",
+      "keycode": 61000,
+      "at": 527.971,
+      "modifiers": {
+        "ctrl": false,
+        "alt": false,
+        "shift": false,
+        "meta": false
+      }
+    }
+  ]
+}
