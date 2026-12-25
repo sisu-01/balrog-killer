@@ -221,7 +221,7 @@ startEmergencyStop(controller);
 try {
   console.log("자동화 시작. 중단하려면 F12를 누르세요.\n");
 
-  if (false) {
+  if (!(await isMapleStoryRunning())) {
     console.log("초기 시나리오 시작");
     for (const [index, step] of initScenario.entries()) {
       if (signal.aborted) {
