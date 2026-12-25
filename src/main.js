@@ -138,8 +138,9 @@ const scenario = [
         await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
         await delay(11000, { signal });
+        const isInLoby = await doubleClickTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
         const isKillSucceess = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
-        if (isKillSucceess.success) {
+        if (isInLoby.success || isKillSucceess.success) {
           break
         }
         await delay(9000, { signal });
@@ -149,36 +150,39 @@ const scenario = [
   {
     name: "나가기",
     run: async ({ signal }) => {
-      while(true) {
-        await playMacro("watchLeft", { signal });
-        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
-        await delay(1000, { signal });
-        await playMacro("watchRight", { signal });
-        await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await delay(1500, { signal });
-        await playMacro("watchLeft", { signal });
-        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-        await delay(1000, { signal });
-        await playMacro("movePortal", { signal });
-        await playMacro("up", { signal });
-        await delay(1000, { signal });
-        const isStillHere = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
-        if (!isStillHere.success) {
-          break
+      const isInLoby = await doubleClickTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
+      if (!isInLoby.success) {
+        while(true) {
+          await playMacro("watchLeft", { signal });
+          await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+          await delay(1000, { signal });
+          await playMacro("watchRight", { signal });
+          await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await delay(1500, { signal });
+          await playMacro("watchLeft", { signal });
+          await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+          await delay(1000, { signal });
+          await playMacro("movePortal", { signal });
+          await playMacro("up", { signal });
+          await delay(1000, { signal });
+          const isStillHere = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
+          if (!isStillHere.success) {
+            break
+          }
         }
+        await delay(5634, { signal });
       }
-      await delay(5634, { signal });
     }
   },
 // 직접 키 입력을 추가하고 싶다면 아래처럼 항목을 추가하세요.
