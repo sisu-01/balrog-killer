@@ -57,34 +57,51 @@ const initScenario = [
   },
 ]
 const scenario = [
+  // {
+  //   name: "테스트",
+  //   run: async ({ signal }) => {
+  //   }
+  // },
   {
-      name: "발록 선택",
-      run: async ({ signal }) => {
-      await doubleClickTemplate( "./src/templates/보스아이콘.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/보스이동.png", { threshold: 0.9 } );
-      await delay(4567, { signal });
+    name: "발록 선택",
+    run: async ({ signal }) => {
+      const isInLoby = await doubleClickTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
+      const isInBoss = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (!isInLoby.success && !isInBoss.success) {
+        await doubleClickTemplate( "./src/templates/보스아이콘.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/보스이동.png", { threshold: 0.9 } );
+        const alreadyBossRoom = await doubleClickTemplate( "./src/templates/이미확인.png", { threshold: 0.9 } );
+        if (!alreadyBossRoom.success) {
+          await delay(4567, { signal });
+        }
       }
+    }
   },
   {
     name: "채널 변경",
     run: async ({ signal }) => {
-      await doubleClickTemplate( "./src/templates/채널이동아이콘.png", { threshold: 0.9 } );
-      await playMacro("moveChannel", { signal });
-      await delay(4123, { signal });
+      const isInGame = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (!isInGame.success) {
+        await doubleClickTemplate( "./src/templates/채널이동아이콘.png", { threshold: 0.9 } );
+        await playMacro("moveChannel", { signal });
+        await delay(4123, { signal });
+      }
     }
   },
   {
     name: "무영 말걸기",
     run: async ({ signal }) => {
-      await doubleClickTemplate( "./src/templates/스킬북.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/1차1.png", { threshold:0.95 } );
-      await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
-      // await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
-      await delay(1519, { signal });
-      await doubleClickTemplate( "./src/templates/무영.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/입장하기.png", { threshold: 0.9 } );
-      await delay(3472, { signal });
+      const isInGame = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (!isInGame.success) {
+        await doubleClickTemplate( "./src/templates/스킬북.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/1차1.png", { threshold:0.95 } );
+        await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+        await delay(1519, { signal });
+        await doubleClickTemplate( "./src/templates/무영.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/입장하기.png", { threshold: 0.9 } );
+        await delay(3472, { signal });
+      }
     }
   },
   {
@@ -101,11 +118,9 @@ const scenario = [
       await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
       await playMacro("watchRight", { signal });
-      await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
-      await delay(2590, { signal });
-      await playMacro("watchLeft", { signal });
-      await delay(2126, { signal });
+      await doubleClickTemplate( "./src/templates/5차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/5차풀디플로이.png", { threshold: 0.9 } );
+      await delay(2000, { signal });
       await playMacro("watchLeft", { signal });
     }
   },
@@ -118,35 +133,51 @@ const scenario = [
   {
     name: "발록 죽이기",
     run: async ({ signal }) => {
-      await playMacro("watchRight", { signal });
-      await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
-      await delay(11000, { signal });
+      while(true) {
+        await playMacro("watchRight", { signal });
+        // await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/5차풀디플로이.png", { threshold: 0.9 } );
+        await delay(11000, { signal });
+        const isKillSucceess = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
+        if (isKillSucceess.success) {
+          break
+        }
+        await delay(9000, { signal });
+      }
     }
   },
   {
     name: "나가기",
     run: async ({ signal }) => {
-      await playMacro("watchLeft", { signal });
-      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
-      await delay(1000, { signal });
-      await playMacro("watchRight", { signal });
-      await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await delay(1000, { signal });
-      await playMacro("watchLeft", { signal });
-      await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
-      await delay(1000, { signal });
-      await playMacro("movePortal", { signal });
+      while(true) {
+        await playMacro("watchLeft", { signal });
+        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+        await delay(1000, { signal });
+        await playMacro("watchRight", { signal });
+        await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await delay(1500, { signal });
+        await playMacro("watchLeft", { signal });
+        await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/0차제트부스터.png", { threshold: 0.9 } );
+        await delay(1000, { signal });
+        await playMacro("movePortal", { signal });
+        await playMacro("up", { signal });
+        await delay(1000, { signal });
+        const isStillHere = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
+        if (!isStillHere.success) {
+          break
+        }
+      }
       await delay(5634, { signal });
     }
   },
