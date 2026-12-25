@@ -178,6 +178,51 @@ export async function findTemplate(
 }
 
 /**
+ * 검색된 좌표를 한 번 클릭
+ */
+export async function clickMatch(match) {
+  if (!match) {
+    return false;
+  }
+
+  const x = Math.round(match.centerX);
+  const y = Math.round(match.centerY);
+
+  await moveCurvedTo(new Point(x, y));
+
+  await mouse.click(Button.LEFT);
+
+  return true;
+}
+
+/**
+ * 템플릿 검색부터 더블클릭까지 수행
+ */
+export async function clickTemplate(
+  templatePath,
+  options = {}
+) {
+  const match = await findTemplate(
+    templatePath,
+    options
+  );
+
+  if (!match) {
+    return {
+      success: false,
+      match: null,
+    };
+  }
+
+  await clickMatch(match);
+
+  return {
+    success: true,
+    match,
+  };
+}
+
+/**
  * 검색된 좌표를 더블클릭
  */
 export async function doubleClickMatch(match) {

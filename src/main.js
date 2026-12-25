@@ -5,7 +5,7 @@ import { cancelShutdown } from "./system/shutdown.js";
 import { launchNexonGame } from "./utils/start.js";
 
 import "dotenv/config";
-import { doubleClickTemplate } from "./templateMatcher/templateMatcher.js";
+import { clickTemplate, doubleClickTemplate } from "./templateMatcher/templateMatcher.js";
 import { isMapleStoryRunning } from "./healthCheck/healthCheck.js";
 
 // ============================================================
@@ -32,27 +32,45 @@ await setTypingDelay(30);
 // 녹화 매크로와 직접 작성한 키 입력/딜레이를 자유롭게 섞을 수 있습니다.
 // ============================================================
 const initScenario = [
-  {
-    name: "게임 실행",
-    run: async ({ signal }) => {
-      launchNexonGame();
-      await delay(59341, { signal });
-    }
-  },
+  // {
+  //   name: "게임 실행",
+  //   run: async ({ signal }) => {
+  //     launchNexonGame();
+  //     while(true) {
+  //       const loadComplete = await doubleClickTemplate( "./src/templates/전투력.png", { threshold: 0.9 } );
+  //       if (loadComplete.success) {
+  //         break
+  //       }
+  //       await delay(1000, { signal });
+  //     }
+  //   }
+  // },
   {
     name: "서버 선택",
     run: async ({ signal }) => {
       await doubleClickTemplate( "./src/templates/크로아1.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/크로아2.png", { threshold: 0.9 } );
       playMacro("choose-server", { signal })
-      await delay(5345, { signal });
     }
   },
   {
     name: "캐릭터 선택",
     run: async ({ signal }) => {
+      while(true) {
+        const loadComplete = await clickTemplate( "./src/templates/아란.png", { threshold: 0.9 } );
+        if (loadComplete.success) {
+          break
+        }
+        await delay(1000, { signal });
+      }
+      playMacro("movePortal", { signal });
+      await delay(500, { signal });
       playMacro("enter", { signal });
-      await delay(10489, { signal });
+      while(true) {
+        const loadComplete = await doubleClickTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
+        if (loadComplete.success) break;
+        await delay(1000, { signal });
+      }
     }
   },
 ]
