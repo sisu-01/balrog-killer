@@ -118,8 +118,8 @@ const scenario = [
       await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
       await playMacro("watchRight", { signal });
-      await doubleClickTemplate( "./src/templates/5차1.png", { threshold: 0.9 } );
-      await doubleClickTemplate( "./src/templates/5차풀디플로이.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
+      await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
       await delay(2000, { signal });
       await playMacro("watchLeft", { signal });
     }
@@ -135,8 +135,8 @@ const scenario = [
     run: async ({ signal }) => {
       while(true) {
         await playMacro("watchRight", { signal });
-        // await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/5차풀디플로이.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
         await delay(11000, { signal });
         const isKillSucceess = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
         if (isKillSucceess.success) {
