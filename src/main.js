@@ -4,9 +4,11 @@ import { uIOhook } from "@fainthit/uiohook-napi-suppress";
 import { cancelShutdown } from "./system/shutdown.js";
 import { launchNexonGame } from "./utils/start.js";
 
-import "dotenv/config";
 import { clickTemplate, doubleClickTemplate } from "./templateMatcher/templateMatcher.js";
 import { isMapleStoryRunning } from "./healthCheck/healthCheck.js";
+
+import { pressInterceptionKey } from "./keyboard/backends/interceptionBackend.js";
+import "dotenv/config";
 
 // ============================================================
 // 사용자 설정
@@ -70,11 +72,23 @@ const initScenario = [
   },
 ]
 const scenario = [
-  // {
-  //   name: "테스트",
-  //   run: async ({ signal }) => {
-  //   }
-  // },
+  {
+    name: "테스트",
+    run: async ({ signal }) => {
+      if (signal.aborted) throw new Error("중단됨");
+      // console.log("3초 안에 메모장을 활성화하세요.");
+      // await delay(3123, { signal });
+      // await pressInterceptionKey("a");     // 소문자 a
+      // await delay(3649, { signal });
+      // await pressInterceptionKey("ctrl");  // Ctrl
+      // await delay(3293, { signal });
+      // await pressInterceptionKey("3");  // Ctrl
+      // await delay(2040, { signal });
+      // await pressInterceptionKey("space"); // Space
+      // await delay(1050, { signal });
+      // await pressInterceptionKey("esc");   // ESC
+    }
+  },
   {
     name: "발록 선택",
     run: async ({ signal }) => {
@@ -159,11 +173,30 @@ const scenario = [
     }
   },
   {
+    name: "장비 분해",
+    run: async ({ signal }) => {
+      const isBossing = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isBossing.success) {
+        await doubleClickTemplate( "./src/templates/인벤토리.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/분해합성.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/일괄등록.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/인벤토리.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/분해.png", { threshold: 0.9 } );
+        await doubleClickTemplate( "./src/templates/이미확인.png", { threshold: 0.9 } );
+        await delay(4000, { signal }); // 분해 시간 걸리니까 기다려라잉
+        await doubleClickTemplate( "./src/templates/분해완료.png", { threshold: 0.9 } );
+        await pressInterceptionKey("esc");
+        await delay(512, { signal });
+        await pressInterceptionKey("esc");
+      }
+    }
+  },
+  {
     name: "3분 대기",
     run: async ({ signal }) => {
       const isBossing = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
       if (isBossing.success) {
-        await delay(161000, { signal });  
+        await delay(160000, { signal });  
       }
     }
   },
