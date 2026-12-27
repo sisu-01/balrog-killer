@@ -68,6 +68,7 @@ const initScenario = [
       playMacro("movePortal", { signal });
       await delay(500, { signal });
       playMacro("enter", { signal });
+      await delay(60000, { signal });
     }
   },
 ]
