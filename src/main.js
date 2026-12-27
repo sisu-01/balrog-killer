@@ -77,8 +77,9 @@ const scenario = [
   //   name: "테스트",
   //   run: async ({ signal }) => {
   //     if (signal.aborted) throw new Error("중단됨");
-  //     await pressInterceptionKey("3");  // 기본공격
-  //     await delay(3123, { signal });
+  //     // await pressInterceptionKey("3");  // 기본공격
+  //     // await doubleClickTemplate( "./src/templates/메이플소식.png", { threshold: 0.9 } );
+  //     // await delay(1233123, { signal });
   //     // console.log("3초 안에 메모장을 활성화하세요.");
   //     // await delay(3123, { signal });
   //     // await pressInterceptionKey("a");     // 소문자 a
