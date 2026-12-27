@@ -222,7 +222,7 @@ const scenario = [
   {
     name: "나가기",
     run: async ({ signal }) => {
-      const isEnd = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
+      const isEnd = await doubleClickTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
       if (isEnd.success) {
         while(true) {
           await playMacro("watchLeft", { signal });
@@ -248,7 +248,8 @@ const scenario = [
           await playMacro("movePortal", { signal });
           await playMacro("up", { signal });
           await delay(1000, { signal });
-          const isStillHere = await doubleClickTemplate( "./src/templates/발록끝.png", { threshold: 0.9 } );
+
+          const isStillHere = await doubleClickTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
           if (!isStillHere.success) {
             break
           }
