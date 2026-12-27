@@ -24,7 +24,7 @@ def main():
   else:
     interception.press(key.lower())
 
-  print(f"Interception 입력 완료: {key}")
+  # print(f"Interception 입력 완료: {key}")
 
 
 if __name__ == "__main__":
