@@ -80,17 +80,6 @@ const scenario = [
   //     // await pressInterceptionKey("3");  // 기본공격
   //     // await doubleClickTemplate( "./src/templates/메이플소식.png", { threshold: 0.9 } );
   //     // await delay(1233123, { signal });
-  //     // console.log("3초 안에 메모장을 활성화하세요.");
-  //     // await delay(3123, { signal });
-  //     // await pressInterceptionKey("a");     // 소문자 a
-  //     // await delay(3649, { signal });
-  //     // await pressInterceptionKey("ctrl");  // Ctrl
-  //     // await delay(3293, { signal });
-  //     // await pressInterceptionKey("3");  // Ctrl
-  //     // await delay(2040, { signal });
-  //     // await pressInterceptionKey("space"); // Space
-  //     // await delay(1050, { signal });
-  //     // await pressInterceptionKey("esc");   // ESC
   //   }
   // },
   {
@@ -274,27 +263,6 @@ const scenario = [
       await delay(1012, { signal });
     }
   },
-// 직접 키 입력을 추가하고 싶다면 아래처럼 항목을 추가하세요.
-// ,{
-//     name: "주소창 열고 URL 입력",
-//     run: async ({ signal }) => {
-//         if (signal.aborted) throw new Error("중단됨");
-//         await tap(Key.LeftControl, Key.L); // Ctrl + L
-//         await typeText("https://example.com", { signal });
-//         await tap(Key.Enter);
-//     }
-// }
-// ,{
-//     name: "Shift를 누른 채 다른 키 입력",
-//     run: async () => {
-//         await press(Key.LeftShift);
-//         try {
-//             await tap(Key.A);
-//         } finally {
-//             await release(Key.LeftShift);
-//         }
-//     }
-// }
 ];
 
 // ============================================================
@@ -351,36 +319,6 @@ try {
     }
     console.log(`\n========== ${loopCount}회차 완료 ==========\n`);
   }
-
-
-  // for (const [index, step] of scenario.entries()) {
-  //   if (signal.aborted) {
-  //     throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
-  //   }
-
-  //   console.log(`[${index + 1}/${scenario.length}] ${step.name}`);
-  //   await step.run({ signal });
-
-  //   // 마지막 단계 도중 F12가 눌린 경우에도 종료 예약으로 넘어가지 않는다.
-  //   if (signal.aborted) {
-  //     throw Object.assign(new Error("사용자에 의해 중단됨"), { name: "AbortError" });
-  //   }
-  // }
-
-  // console.log("\n모든 시나리오 실행 완료.");
-
-  // if (ENABLE_SHUTDOWN) {
-  //   await scheduleShutdown({
-  //     delaySeconds: SHUTDOWN_DELAY_SECONDS,
-  //     force: FORCE_CLOSE_APPS
-  //   });
-  //   shutdownWasScheduled = true;
-
-  //   console.log(`종료까지 ${SHUTDOWN_DELAY_SECONDS}초 남았습니다. 취소하려면 F12를 누르세요.`);
-  //   await delay((SHUTDOWN_DELAY_SECONDS + 1) * 1000, { signal });
-  // } else {
-  //   console.log("종료 기능은 비활성화되어 있습니다. ENABLE_SHUTDOWN을 true로 바꾸면 종료됩니다.");
-  // }
 } catch (error) {
   if (error.name === "AbortError" || signal.aborted) {
     console.warn("\n자동화가 중단되었습니다.");
