@@ -249,6 +249,7 @@ const scenario = [
   {
     name: "장비 분해",
     run: async ({ signal }) => {
+      if (Math.random() >= 1 / 20) return;
       await doubleClickTemplate( "./src/templates/인벤토리.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/분해합성.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/일괄등록.png", { threshold: 0.9 } );
