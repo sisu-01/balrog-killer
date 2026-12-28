@@ -4,7 +4,7 @@ import { uIOhook } from "@fainthit/uiohook-napi-suppress";
 import { cancelShutdown } from "./system/shutdown.js";
 import { launchNexonGame } from "./utils/start.js";
 
-import { clickTemplate, doubleClickTemplate } from "./templateMatcher/templateMatcher.js";
+import { clickTemplate, doubleClickTemplate, findTemplate } from "./templateMatcher/templateMatcher.js";
 import { isMapleStoryRunning } from "./healthCheck/healthCheck.js";
 
 import { pressInterceptionKey } from "./keyboard/backends/interceptionBackend.js";
@@ -77,6 +77,10 @@ const scenario = [
   //   name: "테스트",
   //   run: async ({ signal }) => {
   //     if (signal.aborted) throw new Error("중단됨");
+  //     const leftSide = await findTemplate( "./src/templates/왼쪽위치.png", { threshold: 0.99 } );
+  //     if (leftSide !== null) {
+  //       console.log('break');
+  //     }
   //     // await pressInterceptionKey("3");  // 기본공격
   //     // await doubleClickTemplate( "./src/templates/메이플소식.png", { threshold: 0.9 } );
   //     // await delay(1233123, { signal });
@@ -86,15 +90,15 @@ const scenario = [
     name: "발록 선택",
     run: async ({ signal }) => {
       while(true) {
-        const loadingComplete = await doubleClickTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
-        if (loadingComplete.success) break;
+        const loadingComplete = await findTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
+        if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
       const isInLoby = await doubleClickTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
       const isInBoss = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
       if (!isInLoby.success && !isInBoss.success) {
         await doubleClickTemplate( "./src/templates/보스아이콘.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
+        // await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/보스이동.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/이미확인.png", { threshold: 0.9 } );
         await delay(1000, { signal });
@@ -105,12 +109,12 @@ const scenario = [
     name: "채널 변경",
     run: async ({ signal }) => {
       while(true) {
-        const loadingComplete = await doubleClickTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
-        if (loadingComplete.success) break;
+        const loadingComplete = await findTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
+        if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
-      const isInGame = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (!isInGame.success) {
+      const isInGame = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isInGame === null) {
         await doubleClickTemplate( "./src/templates/채널이동아이콘.png", { threshold: 0.9 } );
         await playMacro("moveChannel", { signal });
         await delay(1000, { signal });
@@ -121,12 +125,12 @@ const scenario = [
     name: "무영 말걸기",
     run: async ({ signal }) => {
       while(true) {
-        const loadingComplete = await doubleClickTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
-        if (loadingComplete.success) break;
+        const loadingComplete = await findTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
+        if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
-      const isInGame = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (!isInGame.success) {
+      const isInGame = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isInGame === null) {
         await doubleClickTemplate( "./src/templates/스킬북.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/1차1.png", { threshold:0.95 } );
         await doubleClickTemplate( "./src/templates/1차스키드대쉬.png", { threshold: 0.9 } );
@@ -141,19 +145,25 @@ const scenario = [
     name: "자리잡기",
     run: async ({ signal }) => {
       while(true) {
-        const loadingComplete = await doubleClickTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
-        if (loadingComplete.success) break;
+        const loadingComplete = await findTemplate( "./src/templates/onoff.png", { threshold: 0.9 } );
+        if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
-      const isBossing = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (isBossing.success) {
-        await playMacro("watchLeft", { signal });
-        await doubleClickTemplate( "./src/templates/0차1.png", { threshold:0.95 } );
-        for (let i = 0; i < 6; i++) {
-          await doubleClickTemplate("./src/templates/0차제트부스터.png", { threshold: 0.9 });
-        }
-        await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
-        await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+      const isBossing = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isBossing !== null) {
+        while(true) {
+          await playMacro("watchLeft", { signal });
+          await doubleClickTemplate( "./src/templates/0차1.png", { threshold:0.95 } );
+          for (let i = 0; i < 6; i++) {
+            await doubleClickTemplate("./src/templates/0차제트부스터.png", { threshold: 0.9 });
+          }
+          await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
+          await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
+          
+          // 왼편으로 잘 갔으면 다음 진행, 가끔 혼란때문에 반대편 감
+          const leftSide = await findTemplate( "./src/templates/왼쪽위치.png", { threshold: 0.97 } );
+          if (leftSide !== null) break;
+        }        
         await playMacro("watchRight", { signal });
         await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
@@ -165,17 +175,17 @@ const scenario = [
   {
     name: "3분 대기",
     run: async ({ signal }) => {
-      const isBossing = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (isBossing.success) {
-        await delay(156000, { signal });  
+      const isBossing = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isBossing !== null) {
+        await delay(153000, { signal });  
       }
     }
   },
   {
     name: "발록 죽이기",
     run: async ({ signal }) => {
-      const isBossing = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (isBossing.success) {
+      const isBossing = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isBossing !== null) {
         while(true) {
           await delay(9000, { signal });
           await playMacro("watchRight", { signal });
@@ -193,8 +203,8 @@ const scenario = [
   {
     name: "전리품 챙기기",
     run: async ({ signal }) => {
-      const isEnd = await doubleClickTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
-      if (isEnd.success) {
+      const isEnd = await findTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
+      if (isEnd !== null) {
         await playMacro("watchLeft", { signal });
         await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
         for (let i = 0; i < 6; i++) {
@@ -213,8 +223,8 @@ const scenario = [
   {
     name: "나가기",
     run: async ({ signal }) => {
-      const isEnd = await doubleClickTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
-      if (isEnd.success) {
+      const isEnd = await findTemplate( "./src/templates/발록보상.png", { threshold: 0.9 } );
+      if (isEnd !== null) {
         while(true) {
           await playMacro("watchLeft", { signal });
           await doubleClickTemplate( "./src/templates/0차1.png", { threshold: 0.9 } );
@@ -248,8 +258,12 @@ const scenario = [
   },
   {
     name: "장비 분해",
-    run: async ({ signal }) => {
-      if (Math.random() >= 1 / 10) return;
+    run: async ({ signal, loopCount }) => {
+      // if (loopCount % 30 !== 0) return;// n = 1개
+      // if (loopCount % 15 !== 0) return;// n = 2개
+      if (loopCount % 10 !== 0) return;// n = 3개
+      // if (loopCount % 7 !== 0) return;// n = 4개
+      // if (loopCount % 6 !== 0) return;// n = 5개
       await doubleClickTemplate( "./src/templates/인벤토리.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/분해합성.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/일괄등록.png", { threshold: 0.9 } );
@@ -316,7 +330,7 @@ try {
         });
       }
       console.log(`[${index + 1}/${scenario.length}] ${step.name}`);
-      await step.run({ signal });
+      await step.run({ signal, loopCount });
     }
     console.log(`\n========== ${loopCount}회차 완료 ==========\n`);
   }
