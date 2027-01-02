@@ -16,7 +16,7 @@ import "dotenv/config";
 
 // 처음에는 false로 두고 매크로 재생을 충분히 테스트하세요.
 // 모든 동작이 정상임을 확인한 뒤 true로 바꾸면 마지막에 Windows 종료를 예약합니다.
-const ENABLE_SHUTDOWN = false;
+const ENABLE_SHUTDOWN = true;
 
 // 종료 예약 후 F12로 취소할 수 있도록 기본 30초 대기합니다.
 const SHUTDOWN_DELAY_SECONDS = 30;
@@ -27,6 +27,8 @@ const FORCE_CLOSE_APPS = true;
 
 // nut-js로 직접 입력할 때 문자 사이의 기본 간격(ms)
 await setTypingDelay(30);
+
+const MAX_LOOP_COUNT = 50;
 
 // ============================================================
 // 시나리오 구성
@@ -332,6 +334,21 @@ try {
       await step.run({ signal, loopCount });
     }
     console.log(`\n========== ${loopCount}회차 완료 ==========\n`);
+
+    // 50회 반복 완료 시 종료
+    if (loopCount >= MAX_LOOP_COUNT) {
+      console.log("최대 반복 횟수 도달. 자동화를 종료합니다.");
+      if (ENABLE_SHUTDOWN) {
+        const { scheduleShutdown } = await import("./system/shutdown.js");
+        await scheduleShutdown(
+          SHUTDOWN_DELAY_SECONDS,
+          FORCE_CLOSE_APPS
+        );
+        shutdownWasScheduled = true;
+      }
+      break;
+    }
+
   }
 } catch (error) {
   if (error.name === "AbortError" || signal.aborted) {
