@@ -94,9 +94,9 @@ const scenario = [
         if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
-      const isInLoby = await doubleClickTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
-      const isInBoss = await doubleClickTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
-      if (!isInLoby.success && !isInBoss.success) {
+      const isInLoby = await findTemplate( "./src/templates/발록로비.png", { threshold: 0.9 } );
+      const isInBoss = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
+      if (isInLoby === null && isInBoss === null) {
         await doubleClickTemplate( "./src/templates/보스아이콘.png", { threshold: 0.9 } );
         // await doubleClickTemplate( "./src/templates/발록.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/보스이동.png", { threshold: 0.9 } );
@@ -149,6 +149,7 @@ const scenario = [
         if (loadingComplete !== null) break;
         await delay(500, { signal });
       }
+      await delay(1000, { signal });
       const isBossing = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
       if (isBossing !== null) {
         while(true) {
@@ -156,10 +157,11 @@ const scenario = [
           await doubleClickTemplate( "./src/templates/0차1.png", { threshold:0.95 } );
           for (let i = 0; i < 6; i++) {
             await doubleClickTemplate("./src/templates/0차제트부스터.png", { threshold: 0.9 });
-          }
+          }          
           await doubleClickTemplate( "./src/templates/1차1.png", { threshold: 0.9 } );
           await doubleClickTemplate( "./src/templates/1차로켓부스터.png", { threshold: 0.9 } );
-          
+          await delay(2000, { signal }); // 로켓부스터 체공중에 왼쪽위치 방해함
+
           // 왼편으로 잘 갔으면 다음 진행, 가끔 혼란때문에 반대편 감
           const leftSide = await findTemplate( "./src/templates/왼쪽위치.png", { threshold: 0.97 } );
           if (leftSide !== null) break;
@@ -167,8 +169,9 @@ const scenario = [
         await playMacro("watchRight", { signal });
         await doubleClickTemplate( "./src/templates/4차1.png", { threshold: 0.9 } );
         await doubleClickTemplate( "./src/templates/4차디스토션필드.png", { threshold: 0.9 } );
-        await delay(2000, { signal });
+        await delay(1000, { signal }); // 미사일 마나 아끼기
         await playMacro("watchLeft", { signal });
+        await delay(2000, { signal }); // 데미지스킨이 발록인게임 방해함
       }
     }
   },
@@ -177,7 +180,7 @@ const scenario = [
     run: async ({ signal }) => {
       const isBossing = await findTemplate( "./src/templates/발록인게임.png", { threshold: 0.9 } );
       if (isBossing !== null) {
-        await delay(153000, { signal });  
+        await delay(151000, { signal });  
       }
     }
   },
@@ -259,11 +262,7 @@ const scenario = [
   {
     name: "장비 분해",
     run: async ({ signal, loopCount }) => {
-      // if (loopCount % 30 !== 0) return;// n = 1개
-      // if (loopCount % 15 !== 0) return;// n = 2개
-      if (loopCount % 10 !== 0) return;// n = 3개
-      // if (loopCount % 7 !== 0) return;// n = 4개
-      // if (loopCount % 6 !== 0) return;// n = 5개
+      if (loopCount % 6 !== 0) return;// 한 번에 분해 30칸 / 드랍아이템수n == loopCount 나누는 수
       await doubleClickTemplate( "./src/templates/인벤토리.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/분해합성.png", { threshold: 0.9 } );
       await doubleClickTemplate( "./src/templates/일괄등록.png", { threshold: 0.9 } );
